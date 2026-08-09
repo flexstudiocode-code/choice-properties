@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Kochi backwaters skyline illustration">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fdfbf4"/>
+  <stop offset="1" stop-color="#dcece4"/>
+</linearGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1230" cy="210" r="86" fill="#d9b95c" opacity="0.85"/>
+<rect y="560" width="1600" height="340" fill="#f7f4ee"/>
+<path d="M0 560 Q 300 500 640 552 T 1600 520 V900 H0 Z" fill="#e9e2d3"/>
+<g fill="#0f5c46" opacity="0.92">
+  <rect x="140" y="400" width="120" height="160" rx="4"/>
+  <path d="M120 412 L200 330 L280 412 Z" fill="#24332c"/>
+  <rect x="420" y="360" width="150" height="200" rx="4"/>
+  <path d="M395 374 L495 270 L595 374 Z" fill="#24332c"/>
+  <rect x="760" y="380" width="110" height="180" rx="4"/>
+  <path d="M740 392 L815 310 L890 392 Z" fill="#24332c"/>
+  <rect x="1050" y="350" width="170" height="210" rx="4"/>
+  <path d="M1020 366 L1135 248 L1250 366 Z" fill="#24332c"/>
+  <rect x="1340" y="400" width="120" height="160" rx="4"/>
+  <path d="M1320 412 L1400 330 L1480 412 Z" fill="#24332c"/>
+</g>
+<g fill="#b8902f" opacity="0.85">
+  <rect x="60" y="470" width="56" height="90" rx="3"/>
+  <rect x="300" y="440" width="64" height="120" rx="3"/>
+  <rect x="640" y="452" width="52" height="108" rx="3"/>
+  <rect x="1180" y="430" width="72" height="130" rx="3"/>
+</g>
+</svg>

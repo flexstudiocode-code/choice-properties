@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Panampilly Garden Villa">
+<rect width="800" height="600" fill="#eef4ef"/>
+<circle cx="640" cy="150" r="54" fill="#d9b95c" opacity="0.9"/>
+<rect y="470" width="800" height="130" fill="#e9e2d3"/>
+
+<path d="M0 470 Q 200 440 400 468 T 800 460" fill="none" stroke="#d9b95c" stroke-width="3" opacity="0.6"/>
+
+<path d="M260 470 L260 310 L400 230 L540 310 L540 470 Z" fill="#f7f4ee"/>
+<rect x="285" y="330" width="80" height="80" rx="4" fill="#a8c8b6"/>
+<rect x="435" y="330" width="80" height="80" rx="4" fill="#a8c8b6"/>
+<rect x="364" y="360" width="72" height="110" rx="4" fill="#b8902f"/>
+</svg>

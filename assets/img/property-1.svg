@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Marine Drive Panorama Penthouse">
+<rect width="800" height="600" fill="#dcece4"/>
+<circle cx="640" cy="150" r="54" fill="#d9b95c" opacity="0.9"/>
+<rect y="470" width="800" height="130" fill="#e9e2d3"/>
+<path d="M140 470 L120 400 L160 400 Z M180 470 L160 380 L200 380 Z" fill="#15805f"/>
+<path d="M650 470 L630 390 L670 390 Z M700 470 L680 400 L720 400 Z" fill="#0f5c46"/>
+<path d="M0 470 Q 200 440 400 468 T 800 460" fill="none" stroke="#d9b95c" stroke-width="3" opacity="0.6"/>
+
+<path d="M250 470 L250 300 L340 240 L400 280 L550 280 L550 470 Z" fill="#ffffff"/>
+<rect x="300" y="300" width="110" height="90" rx="4" fill="#a8c8b6"/>
+<rect x="440" y="300" width="80" height="90" rx="4" fill="#a8c8b6"/>
+<rect x="420" y="400" width="76" height="70" rx="4" fill="#b8902f"/>
+<line x1="400" y1="280" x2="400" y2="470" stroke="#15805f" stroke-width="4"/>
+</svg>
